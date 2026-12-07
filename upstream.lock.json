@@ -4,33 +4,32 @@
     "blowfish": {
       "release": {
         "repository": "nunocoracao/blowfish",
-        "tag": "v2.104.0",
-        "url": "https://github.com/nunocoracao/blowfish/releases/tag/v2.104.0",
-        "publishedAt": null
+        "tag": "v3.12.0",
+        "url": "https://github.com/nunocoracao/blowfish/releases/tag/v3.12.0",
+        "publishedAt": "2026-12-04T18:00:12Z"
       },
       "documentation": {
         "repository": "nunocoracao/blowfish",
         "path": "exampleSite/content/docs",
-        "sha": null,
-        "url": null,
-        "committedAt": null
+        "sha": "bbd2aab9795ce5ba8d6957e1558b9e0be399fd95",
+        "url": "https://github.com/nunocoracao/blowfish/commit/bbd2aab9795ce5ba8d6957e1558b9e0be399fd95",
+        "committedAt": "2026-12-04T17:55:52Z"
       }
     },
     "hugo": {
       "release": {
         "repository": "gohugoio/hugo",
-        "tag": "v0.164.0",
-        "url": "https://github.com/gohugoio/hugo/releases/tag/v0.164.0",
-        "publishedAt": null
+        "tag": "v0.171.1",
+        "url": "https://github.com/gohugoio/hugo/releases/tag/v0.171.1",
+        "publishedAt": "2026-12-05T15:28:41Z"
       },
       "documentation": {
         "repository": "gohugoio/hugoDocs",
         "path": "content",
-        "sha": null,
-        "url": null,
-        "committedAt": null
+        "sha": "ad3508c8ba3e298e63cc148047419e100d7e9847",
+        "url": "https://github.com/gohugoio/hugoDocs/commit/ad3508c8ba3e298e63cc148047419e100d7e9847",
+        "committedAt": "2026-12-07T05:11:20Z"
       }
     }
   }
 }
-
